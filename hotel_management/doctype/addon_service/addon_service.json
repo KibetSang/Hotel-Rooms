@@ -1,0 +1,17 @@
+
+{
+  "doctype": "DocType",
+  "name": "Addon Service",
+  "module": "Hotel Management",
+  "fields": [
+    {"fieldname":"service_name","label":"Service Name","fieldtype":"Data","reqd":1},
+    {"fieldname":"price","label":"Default Price","fieldtype":"Currency","reqd":1},
+    {"fieldname":"description","label":"Description","fieldtype":"Small Text"},
+    {"fieldname":"erpnext_item","label":"ERPNext Item","fieldtype":"Link","options":"Item"},
+    {"fieldname":"income_account","label":"Income Account","fieldtype":"Link","options":"Account"}
+  ],
+  "permissions": [
+    {"role":"Hotel Manager","read":1,"write":1,"create":1,"delete":1},
+    {"role":"Front Desk","read":1}
+  ]
+}

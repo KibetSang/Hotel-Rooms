@@ -1,0 +1,9 @@
+
+{
+  "doctype": "Report",
+  "name": "Revenue Report",
+  "ref_doctype": "Booking",
+  "is_standard": "Yes",
+  "report_type": "Script Report",
+  "module": "Hotel Management"
+}

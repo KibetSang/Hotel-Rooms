@@ -1,0 +1,16 @@
+
+{
+  "label": "Hotel",
+  "category": "Modules",
+  "sequence_id": 1,
+  "content": [
+    {"type": "shortcut", "label": "Rooms", "link_to": "List/Room", "shortcut_name": "Rooms"},
+    {"type": "shortcut", "label": "Bookings", "link_to": "List/Booking", "shortcut_name": "Bookings"},
+    {"type": "shortcut", "label": "Add-on Services", "link_to": "List/Addon Service", "shortcut_name": "Add-on Services"},
+    {"type": "shortcut", "label": "Occupancy Report", "link_to": "query-report/Occupancy Report", "shortcut_name": "Occupancy Report"},
+    {"type": "shortcut", "label": "Revenue Report", "link_to": "query-report/Revenue Report", "shortcut_name": "Revenue Report"}
+  ],
+  "doctype": "Workspace",
+  "module": "Hotel Management",
+  "name": "Hotel"
+}

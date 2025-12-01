@@ -1,0 +1,21 @@
+
+{
+  "doctype": "DocType",
+  "name": "Hotel Settings",
+  "module": "Hotel Management",
+  "issingle": 1,
+  "fields": [
+    {"fieldname":"company","label":"Company","fieldtype":"Link","options":"Company"},
+    {"fieldname":"currency","label":"Currency","fieldtype":"Link","options":"Currency"},
+    {"fieldname":"erpnext_integration","label":"Use ERPNext Integration","fieldtype":"Check","default":0},
+    {"fieldname":"room_income_account","label":"Room Income Account","fieldtype":"Link","options":"Account"},
+    {"fieldname":"addon_income_account","label":"Addon Income Account","fieldtype":"Link","options":"Account"},
+    {"fieldname":"receivable_account","label":"Receivable Account (Internal Ledger)","fieldtype":"Data","default":"Accounts Receivable"},
+    {"fieldname":"tax_template","label":"Sales Taxes and Charges Template","fieldtype":"Link","options":"Sales Taxes and Charges Template"},
+    {"fieldname":"default_checkin_time","label":"Default Check-in Time","fieldtype":"Time"},
+    {"fieldname":"default_checkout_time","label":"Default Check-out Time","fieldtype":"Time"}
+  ],
+  "permissions": [
+    {"role":"Hotel Manager","read":1,"write":1}
+  ]
+}

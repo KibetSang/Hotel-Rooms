@@ -1,0 +1,37 @@
+
+{
+  "doctype": "DocType",
+  "name": "Booking",
+  "module": "Hotel Management",
+  "autoname": "naming_series:",
+  "naming_series": "BOOK-.YYYY.-",
+  "track_changes": 1,
+  "is_submittable": 1,
+  "fields": [
+    {"fieldname":"party_type","label":"Party Type","fieldtype":"Select","options":"Customer
+Lead
+Guest","default":"Customer"},
+    {"fieldname":"customer","label":"Customer","fieldtype":"Dynamic Link","options":"party_type","reqd":1},
+    {"fieldname":"room","label":"Room","fieldtype":"Link","options":"Room","reqd":1},
+    {"fieldname":"check_in","label":"Check-in","fieldtype":"Datetime","reqd":1},
+    {"fieldname":"check_out","label":"Check-out","fieldtype":"Datetime","reqd":1},
+    {"fieldname":"status","label":"Status","fieldtype":"Select","options":"Draft
+Confirmed
+Checked In
+Checked Out
+Cancelled","default":"Draft","reqd":1},
+    {"fieldname":"room_rate","label":"Room Rate","fieldtype":"Currency"},
+    {"fieldname":"nights","label":"Nights","fieldtype":"Int","read_only":1},
+    {"fieldname":"addon_items","label":"Add-on Items","fieldtype":"Table","options":"Booking Addon Item"},
+    {"fieldname":"total_room_amount","label":"Room Amount","fieldtype":"Currency","read_only":1},
+    {"fieldname":"total_addon_amount","label":"Add-on Amount","fieldtype":"Currency","read_only":1},
+    {"fieldname":"grand_total","label":"Grand Total","fieldtype":"Currency","read_only":1},
+    {"fieldname":"folio_invoice","label":"Sales Invoice","fieldtype":"Link","options":"Sales Invoice"},
+    {"fieldname":"posting_date","label":"Posting Date","fieldtype":"Date"}
+  ],
+  "permissions": [
+    {"role":"Hotel Manager","read":1,"write":1,"create":1,"submit":1,"cancel":1},
+    {"role":"Front Desk","read":1,"write":1,"create":1,"submit":1},
+    {"role":"Accounts","read":1}
+  ]
+}

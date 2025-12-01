@@ -1,0 +1,24 @@
+
+{
+  "doctype": "DocType",
+  "name": "Room",
+  "module": "Hotel Management",
+  "custom": 0,
+  "track_changes": 1,
+  "fields": [
+    {"fieldname":"room_number","label":"Room Number","fieldtype":"Data","unique":1,"reqd":1},
+    {"fieldname":"room_type","label":"Room Type","fieldtype":"Link","options":"Room Type","reqd":1},
+    {"fieldname":"status","label":"Status","fieldtype":"Select","options":"Available
+Reserved
+Occupied
+Out of Service","default":"Available","reqd":1},
+    {"fieldname":"rate","label":"Rate (Override)","fieldtype":"Currency"},
+    {"fieldname":"floor","label":"Floor","fieldtype":"Data"},
+    {"fieldname":"notes","label":"Notes","fieldtype":"Small Text"}
+  ],
+  "permissions": [
+    {"role":"Hotel Manager","read":1,"write":1,"create":1,"delete":1},
+    {"role":"Front Desk","read":1,"write":1},
+    {"role":"Housekeeping","read":1}
+  ]
+}

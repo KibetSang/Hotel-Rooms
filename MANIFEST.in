@@ -1,0 +1,7 @@
+
+include MANIFEST.in
+recursive-include hotel_management *.json
+recursive-include hotel_management *.py
+recursive-include hotel_management *.js
+recursive-include hotel_management *.md
+recursive-include hotel_management *.txt

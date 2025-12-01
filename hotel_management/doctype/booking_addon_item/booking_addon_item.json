@@ -1,0 +1,13 @@
+
+{
+  "doctype": "DocType",
+  "name": "Booking Addon Item",
+  "module": "Hotel Management",
+  "istable": 1,
+  "fields": [
+    {"fieldname":"service","label":"Service","fieldtype":"Link","options":"Addon Service","in_list_view":1,"reqd":1},
+    {"fieldname":"qty","label":"Qty","fieldtype":"Float","in_list_view":1,"reqd":1,"default":1},
+    {"fieldname":"rate","label":"Rate","fieldtype":"Currency","in_list_view":1,"reqd":1},
+    {"fieldname":"amount","label":"Amount","fieldtype":"Currency","in_list_view":1,"read_only":1}
+  ]
+}
