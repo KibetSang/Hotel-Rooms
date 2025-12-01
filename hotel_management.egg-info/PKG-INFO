@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: hotel_management
+Version: 0.1.0
+Summary: Hotel Rooms, Addon Services, Booking, GL & Reports (Frappe App)
+Author: Your Company
+Author-email: support@example.com
+License: MIT
+Dynamic: author
+Dynamic: author-email
+Dynamic: license
+Dynamic: summary
